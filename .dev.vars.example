@@ -1,0 +1,2 @@
+# Local Cloudflare env vars for wrangler preview/deploy
+NEXTJS_ENV=development

@@ -1,0 +1,405 @@
+{
+  "header": {
+    "emergency": "Emergency",
+    "lifeline": "Hospital Lifeline",
+    "login": "Login",
+    "logout": "Logout",
+    "profile": "Profile"
+  },
+  "search": {
+    "search": "Search Doctor or Service"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "service": "Range of Service",
+    "department": "Departments",
+    "doctors": "Doctors",
+    "news": "News",
+    "csr": "CSR",
+    "faq": "FAQ",
+    "appointment": "Appointment",
+    "contact": "Contact Us",
+    "medicine": "Medicine",
+    "surgery": "Surgery",
+    "paediatric_surgery": "Paediatric Surgery",
+    "burn_plastic_surgery": "Burn & Plastic Surgery",
+    "neurosurgery": "Neurosurgery",
+    "cardiac_medicine": "Cardiac & Medicine",
+    "orthopedic": "Orthopedic",
+    "ent": "ENT",
+    "cancer": "Cancer",
+    "psychiatry": "Psychiatry",
+    "gynae_obs": "Gynae & Obs",
+    "paediatric": "Paediatric",
+    "kidney": "Kidney",
+    "medicine_kidney": "Medicine & Kidney",
+    "neuromedicine": "Neuromedicine",
+    "rheumatology": "Rheumatology",
+    "chest_medicine_heart": "Chest, Medicine & Heart",
+    "diabetes_hormone": "Diabetes & Hormone",
+    "physical_medicine": "Physical Medicine",
+    "respiratory_medicine": "Respiratory Medicine",
+    "liver_hepatology": "Liver (Hepatology)",
+    "urology": "Urology",
+    "dental": "Dental",
+    "skin_vd": "Skin & VD",
+    "all": "All",
+    "about_demo": "About Dream Hospital",
+    "history": "Our History",
+    "md": "From MD's Desk",
+    "mission": "Mission & Vision",
+    "cardiology": "Cardiology",
+    "neurology": "Neurology",
+    "diagnostic": "Diagnostic Center",
+    "orthopedics": "Orthopedics",
+    "pediatrics": "Pediatrics",
+    "gynecology": "Gynecology",
+    "obstetrics": "Obstetrics"
+  },
+  "footer": {
+    "contactInfo": {
+      "title": "Contact Information",
+      "hospitalName": "Dream Hospital",
+      "address": "Plot No. 380 (old) 2 (new), Road No. 27 (old) 16 (new), Dhanmondi, Dhaka-1209, Bangladesh",
+      "phone": "Phone: +8801754898514",
+      "email": "Email: info@dreamhospital.com"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "links": {
+        "aboutUs": "About Us",
+        "services": "Services",
+        "contactUs": "Contact Us",
+        "terms": "Terms & Conditions",
+        "privacy": "Privacy Policy"
+      }
+    },
+    "followUs": {
+      "title": "Follow Us"
+    },
+    "location": {
+      "title": "Our Location"
+    },
+    "copyright": "@ 2025 Dream Hospital. All Rights Reserved."
+  },
+  "banner": {
+    "slide1": {
+      "title": "Welcome to Dream Hospital",
+      "subtitle": "Providing world-class healthcare services to our community.",
+      "buttonText": "Learn More"
+    },
+    "slide2": {
+      "title": "Expert Doctors",
+      "subtitle": "Experienced and dedicated professionals at your service.",
+      "buttonText": "Our Doctors"
+    },
+    "slide3": {
+      "title": "State-of-the-Art Facilities",
+      "subtitle": "Modern operating theaters and equipment for the best outcomes.",
+      "buttonText": "Explore Facilities"
+    },
+    "slide4": {
+      "title": "Community Health Camps",
+      "subtitle": "Extending care beyond the hospital walls.",
+      "buttonText": "Join Us"
+    }
+  },
+  "home-short": {
+    "departments": "Departments",
+    "services": "Medical Services",
+    "find": "Find a Doctor",
+    "request": "Request an Appointment",
+    "departments-details": "The Backbone of our Clinic",
+    "services-details": "A list of all available",
+    "find-details": "All our staff by department",
+    "request-details": "Call us or fill in a form",
+    "more": "More"
+  },
+  "home": {
+    "welcome": {
+      "title": "Welcome to Our Hospital!",
+      "subtitle": "An Integrated Healthcare System with Modern Facility, Where You Live",
+      "description_1": "We are a team of highly skilled and experienced healthcare professionals dedicated to providing the highest quality care to our patients. Our clinic offers a wide range of medical services, from routine check-ups to complex surgeries. We are committed to delivering exceptional patient care and making a positive impact on the health and well-being of our community.",
+      "description_2": "Our Hospital is equipped with state-of-the-art technology and modern facilities, ensuring that our patients receive the best possible care. We are committed to providing exceptional patient care and making a positive impact on the health and well-being of our community.",
+      "description_3": "Our team of experienced healthcare professionals is dedicated to providing personalized attention and compassionate care to each patient. We strive to create a welcoming and supportive environment that makes our patients feel at ease.",
+      "appointment": "Book an Appointment",
+      "learn": "Learn More",
+      "more_about": "More about us"
+    },
+    "departments": {
+      "title": "Our Departments",
+      "subtitle": "Discover Our Medical Services",
+      "surgery": "Surgery",
+      "radiology": "Radiology",
+      "pathology": "Pathology",
+      "eqp": "Mordern Equipment",
+      "eqp_details": "Our equipment is designed to provide the best possible experience for our customers. We have a wide range of modern equipment that is designed to provide the best possible experience for our customers.",
+      "checkout": "Checkout All Departments"
+    },
+    "home_doctors": {
+      "title": "Meet Our Doctors",
+      "subtitle": "Experienced and dedicated professionals at your service.",
+      "all": "See All Doctors"
+    },
+    "news": {
+      "title": "Latest News",
+      "subtitle": "Stay Updated with Our Latest News",
+      "all": "See All News",
+      "read": "Read More"
+    }
+  },
+  "csr": {
+    "title": "Our CSR Initiatives",
+    "community-title": "Community Outreach",
+    "community-description": "We actively engage with our community by organizing free medical camps, health checkups, and wellness programs for underserved populations.",
+    "community-alt": "Community Outreach",
+    "education-title": "Education & Awareness",
+    "education-description": "Spreading awareness about health and hygiene through educational programs is one of our primary objectives. We partner with schools and NGOs to empower communities with knowledge.",
+    "education-alt": "Education & Awareness",
+    "environment-title": "Environmental Sustainability",
+    "environment-description": "We are committed to reducing our carbon footprint by adopting eco-friendly practices and supporting reforestation efforts.",
+    "environment-alt": "Environmental Sustainability",
+    "disaster-title": "Disaster Relief",
+    "disaster-description": "During times of natural disasters, we provide essential medical aid, food, and support to affected communities to help them recover and rebuild.",
+    "disaster-alt": "Disaster Relief",
+    "cta-title": "Join Us in Making a Difference",
+    "cta-description": "We believe in the power of collective efforts. Partner with us to create a positive impact and make the world a healthier, happier place.",
+    "cta-button": "Contact Us"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "What are your hospital's visiting hours?",
+    "a1": "Our visiting hours are from 9:00 AM to 8:00 PM daily.",
+    "q2": "How can I book an appointment?",
+    "a2": "You can book an appointment online or by calling our reception desk.",
+    "q3": "Do you offer emergency services?",
+    "a3": "Yes, we offer 24/7 emergency services.",
+    "q4": "What insurance providers do you work with?",
+    "a4": "We accept most major insurance providers. Please contact us for specific details.",
+    "q5": "Do you have a pharmacy on-site?",
+    "a5": "Yes, we have a fully equipped pharmacy within the hospital premises.",
+    "q6": "How do I find a specialist?",
+    "a6": "You can find a specialist by visiting our 'Find a Doctor' section on the website.",
+    "q7": "What are the payment options available?",
+    "a7": "We accept cash, credit/debit cards, and online payments.",
+    "q8": "Do you provide ambulance services?",
+    "a8": "Yes, we have a 24/7 ambulance service available.",
+    "q9": "Can I reschedule my appointment?",
+    "a9": "Yes, appointments can be rescheduled by contacting our reception.",
+    "q10": "What are the charges for a general consultation?",
+    "a10": "General consultation charges vary depending on the department. Please contact us for details.",
+    "q11": "Are medical tests available on-site?",
+    "a11": "Yes, we have a diagnostic lab offering a range of medical tests.",
+    "q12": "Is parking available at the hospital?",
+    "a12": "Yes, we provide free parking for all patients and visitors.",
+    "q13": "Can I get a medical certificate from the hospital?",
+    "a13": "Yes, medical certificates are provided upon request after a consultation.",
+    "q14": "Do you offer health check-up packages?",
+    "a14": "Yes, we offer a variety of health check-up packages tailored to your needs.",
+    "q15": "Is Wi-Fi available at the hospital?",
+    "a15": "Yes, complimentary Wi-Fi is available for all patients and visitors.",
+    "q16": "Do you offer maternity services?",
+    "a16": "Yes, we have comprehensive maternity and child care services.",
+    "q17": "What COVID-19 safety measures are in place?",
+    "a17": "We follow strict COVID-19 protocols, including regular sanitization and temperature checks.",
+    "q18": "How can I request my medical records?",
+    "a18": "Medical records can be requested at our medical records department.",
+    "q19": "Are meals provided for admitted patients?",
+    "a19": "Yes, we provide nutritious meals based on the patient's dietary requirements.",
+    "q20": "Do you have specialist doctors available on weekends?",
+    "a20": "Yes, specialist doctors are available on weekends. Please book an appointment in advance."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "We’re here to help! Reach out to us through any of the following means or fill out the contact form below.",
+    "emergency": {
+      "title": "Emergency",
+      "subtitle": "24x7 Emergency Service",
+      "phone": "+8801234567890"
+    },
+    "email": {
+      "title": "Email",
+      "subtitle": "Feel free to write to us",
+      "address": "info@dreamhospital.com"
+    },
+    "location": {
+      "title": "Location",
+      "address": "Dream Hospital, Patiya, Chattogram, Bangladesh",
+      "map": "View on Google Maps"
+    },
+    "form": {
+      "name": { "label": "Your Name", "placeholder": "Enter your full name" },
+      "email": {
+        "label": "Your Email",
+        "placeholder": "Enter your email address"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter your phone number"
+      },
+      "queryType": {
+        "title": "Type of Query:",
+        "options": {
+          "general": "General Inquiry",
+          "appointment": "Appointment Request",
+          "feedback": "Feedback"
+        }
+      },
+      "selectDoctor": {
+        "label": "Select Doctor",
+        "placeholder": "Choose a doctor"
+      },
+      "selectSpeciality": {
+        "label": "Select Speciality",
+        "placeholder": "Choose a speciality"
+      },
+      "appointmentDate": {
+        "label": "Select Date",
+        "placeholder": "Choose appointment date"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Write your message here"
+      },
+      "submitButton": "Submit"
+    },
+    "imageAlt": "Contact Us Image",
+    "map": {
+      "title": "Find us on Google Maps",
+      "src": "https://www.google.com/maps?q=23.7468,90.3740&z=17&output=embed"
+    }
+  },
+  "doctors": {
+    "title": "Meet Our Doctors",
+    "no_data": "No Doctors Found",
+    "book": "Book an Appointment"
+  },
+  "about": {
+    "hospital_overview": "Hospital Overview",
+    "hospital_description": "Our hospital is a leading healthcare institution dedicated to providing world-class medical services with cutting-edge technology and compassionate patient care. With a team of highly experienced doctors, nurses, and healthcare professionals, we strive to ensure the well-being of our patients by offering comprehensive medical treatment across various specialties.\n\nWe are equipped with modern diagnostic and therapeutic facilities, allowing us to deliver accurate diagnoses and effective treatments. Our hospital integrates advanced medical research with innovative clinical practices to provide top-tier healthcare solutions. Our specialized departments, including cardiology, neurology, orthopedics, pediatrics, oncology, and emergency services, work collaboratively to ensure that every patient receives personalized care tailored to their needs.\n\nPatient-centered care is at the heart of our philosophy. We prioritize safety, comfort, and efficiency, making healthcare accessible and convenient for our patients. From state-of-the-art operation theaters to advanced imaging and laboratory facilities, our hospital offers a one-stop solution for all medical needs. Additionally, our well-equipped intensive care units (ICUs) provide round-the-clock monitoring and expert supervision for critical cases.\n\nBeyond treatment, we focus on preventive healthcare, offering wellness programs, health screenings, and patient education initiatives. We believe that prevention is as crucial as cure, and we actively promote a holistic approach to health and well-being. Our commitment to excellence, ethical medical practices, and community service makes us a trusted healthcare provider.\n\nWe continue to grow and evolve, embracing the latest medical advancements to provide superior healthcare services. Whether you need emergency care, routine check-ups, or specialized treatments, our hospital is here to serve you with dedication and professionalism.",
+    "services_glance": "At a Glance...",
+    "why_choose_us": "Why Choose Us?",
+    "experienced_doctors": "Experienced Doctors",
+    "experienced_doctors_desc": "Our hospital boasts a team of highly skilled and experienced doctors who specialize in various medical fields. They are dedicated to providing accurate diagnoses and effective treatments to ensure the best outcomes for our patients. With years of training and hands-on experience, our doctors stay updated with the latest medical advancements, ensuring that our patients receive world-class care.",
+    "modern_facilities": "Modern Facilities",
+    "modern_facilities_desc": "We take pride in our state-of-the-art medical facilities, which include advanced diagnostic centers, fully equipped operation theaters, and comfortable patient rooms. Our hospital is designed to provide a seamless and efficient healthcare experience, ensuring that our patients receive top-quality treatment in a safe and hygienic environment.",
+    "advanced_technology": "Advanced Technology",
+    "advanced_technology_desc": "Utilizing the latest medical technology, we ensure precision and efficiency in every aspect of our treatment process. From robotic-assisted surgeries to AI-powered diagnostics, our commitment to innovation helps us deliver the highest standard of care while reducing risks and improving recovery times.",
+    "comprehensive_care": "Comprehensive Care",
+    "comprehensive_care_desc": "We provide a full spectrum of healthcare services, including preventive care, diagnostics, treatment, and rehabilitation. Our multidisciplinary team collaborates to develop personalized treatment plans that cater to the unique needs of each patient, ensuring holistic and effective medical solutions.",
+    "patient_satisfaction": "Patient Satisfaction",
+    "patient_satisfaction_desc": "Our primary goal is to ensure patient satisfaction by offering compassionate and efficient care. We value patient feedback and continuously strive to enhance our services to provide a comfortable and reassuring healthcare experience. Our dedicated support staff ensures that every patient receives the attention and care they deserve.",
+    "emergency_services": "24/7 Emergency Services",
+    "emergency_services_desc": "Our emergency department is equipped to handle critical medical situations with speed and efficiency. Our team of emergency specialists is available 24/7 to provide immediate care and life-saving interventions, ensuring that patients in urgent need receive the best possible treatment.",
+    "mission_vision": "Mission and Vision",
+    "mission": "Our Mission",
+    "vision": "Our Vision",
+    "mission_desc": "To provide world-class healthcare services with compassion, integrity, and excellence, ensuring the well-being of our patients and the community.",
+    "mission_state": "Our mission is to deliver high-quality, patient-centered healthcare through advanced medical technologies, experienced professionals, and a commitment to continuous improvement.",
+    "vision_desc": "To be a globally recognized healthcare leader, known for innovation, exceptional patient care, and medical excellence.",
+    "vision_state_1": "To revolutionize healthcare by integrating cutting-edge technology and personalized treatments for better patient outcomes.",
+    "vision_state_2": "To build a healthier society by fostering medical research, education, and community outreach programs.",
+    "vision_state_3": "To set the standard for quality, safety, and innovation in healthcare, ensuring accessible and affordable treatment for all.",
+    "core_values": "Core Values",
+    "core_value_1": "Compassion",
+    "core_value_2": "Quality",
+    "core_value_3": "Innovation",
+    "core_value_4": "Patient Care",
+    "core_value_5": "Safety",
+    "core_value_6": "Excellence"
+  },
+  "history": {
+    "title": "Our History",
+    "description": "Dream Hospital was established in 1995 with a mission to provide exceptional healthcare services to the community. Over the years, we have grown into a trusted institution, offering advanced medical treatments and compassionate patient care. Our journey began with a small team of dedicated doctors and staff, committed to making a difference in people's lives. \n\nIn 2005, we expanded our facilities to include state-of-the-art medical technology, allowing us to offer specialized treatments in cardiology, neurology, oncology, and more. This expansion enabled us to serve a larger patient base and improve healthcare outcomes significantly. \n\nBy 2015, we were recognized as one of the leading healthcare providers in the region, known for our commitment to innovation and excellence. Our hospital introduced advanced diagnostic and surgical procedures, further enhancing the quality of care. \n\nIn 2022, we launched new specialized departments, including advanced emergency care, critical care units, and rehabilitation centers. Today, Dream Hospital continues to evolve, striving for excellence and ensuring that every patient receives the highest standard of medical care. Our commitment to compassion, innovation, and quality healthcare remains unwavering as we look forward to a future of continued growth and service.",
+    "milestone_1": "Established in 1995 with a mission to serve the community.",
+    "milestone_2": "Expanded facilities in 2005 with modern medical technology.",
+    "milestone_3": "Recognized as a leading healthcare provider in 2015.",
+    "milestone_4": "Launched specialized departments and advanced care units in 2022."
+  },
+  "departments": {
+    "title": "Departments at a Glance",
+    "medicine": "Medicine",
+    "ortho": "Orthopedics",
+    "phy_medicine": "Physical Medicine",
+    "urology": "Urology",
+    "cardio": "Cardiology",
+    "surgery": "Surgery",
+    "gynecology": "Gynecology & OBS",
+    "ent": "ENT (Ear, Nose, and Throat)",
+    "gastroenterology": "Gastroenterology",
+    "pediatrics": "Pediatrics",
+    "skin_vd": "Skin & VD",
+    "neuro": "Neurology",
+    "dermatology": "Dermatology",
+    "dentistry": "Dentistry",
+    "details": "See Details"
+  },
+  "summary": {
+    "point_1": "One of the leading provider of diagnostic services in Patiya.",
+    "point_2": "State-of-the-art medical technology and equipment.",
+    "point_3": "Experienced and skilled medical professionals.",
+    "point_4": "Comprehensive range of medical services.",
+    "point_5": "Patient-centered approach to care.",
+    "point_6": "24/7 Emergency Services.",
+    "point_7": "Advanced diagnostic and surgical procedures.",
+    "point_8": "Comprehensive maternity and child care services.",
+    "point_9": "Dedicated departments for cardiology, neurology, and oncology.",
+    "point_10": "Advanced emergency care.",
+    "point_11": "Logistics capabilities, that include scores of couriers and ambulances.",
+    "point_12": "State-of-the-art operation theaters.",
+    "point_13": "Advanced imaging and laboratory facilities."
+  },
+  "shortcuts": {
+    "appointment": "Make an Appointment",
+    "contact": "Contact Us",
+    "find": "Find Us on Google Maps"
+  },
+  "login_signup": {
+    "login": "Log in",
+    "signup": "Sign up",
+    "phone": "Mobile Number",
+    "phone_placeholder": "Enter your mobile number",
+    "password": "Password",
+    "password_placeholder": "Enter your password",
+    "remember": "Remember me",
+    "forget": "Forget Password?",
+    "access": "Can't access your account?",
+    "already": "Already have an account?",
+    "no_account": "Don't have an account?",
+    "click_login": "Click here to log in",
+    "click_signup": "Click here to sign up",
+    "invalid_phone": "Invalid mobile number",
+    "no_number": "Mobile number not found",
+    "min_number": "Mobile number must be at least 10 digits",
+    "max_number": "Mobile number cannot exceed 15 digits",
+    "min_pass": "Password must be at least 6 characters",
+    "wrong_pass": "Wrong password",
+    "name": "Full Name",
+    "name_placeholder": "Enter your full name",
+    "age": "Age",
+    "age_placeholder": "Enter your age",
+    "dob": "Date of Birth",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "confirm_password": "Confirm password",
+    "confirm_password_placeholder": "Confirm your password",
+    "email": "Email",
+    "email_placeholder": "Enter your email"
+  },
+  "otp": {
+    "otp_verification": "OTP Verification",
+    "enter_otp": "Enter the 4-digit OTP sent to your mobile number",
+    "verify": "Verify",
+    "invalid_otp": "Please enter a valid 4-digit OTP",
+    "resend_in": "Resend in",
+    "resend_otp": "Resend OTP"
+  },
+  "forget_password": {
+    "title": "Forget Password?",
+    "submit": "Submit",
+    "email_sent": "An email has been sent to your email address"
+  }
+}

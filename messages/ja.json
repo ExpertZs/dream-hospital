@@ -1,0 +1,405 @@
+{
+  "header": {
+    "emergency": "救急",
+    "lifeline": "ホスピタル・ライフライン",
+    "login": "ログイン",
+    "logout": "ログアウト",
+    "profile": "プロフィール"
+  },
+  "search": {
+    "search": "医師またはサービスを検索"
+  },
+  "nav": {
+    "home": "ホーム",
+    "about": "私たちについて",
+    "service": "サービス一覧",
+    "department": "診療科",
+    "doctors": "医師",
+    "news": "ニュース",
+    "csr": "CSR",
+    "faq": "よくある質問",
+    "appointment": "予約",
+    "contact": "お問い合わせ",
+    "medicine": "内科",
+    "surgery": "外科",
+    "paediatric_surgery": "小児外科",
+    "burn_plastic_surgery": "熱傷・形成外科",
+    "neurosurgery": "脳神経外科",
+    "cardiac_medicine": "循環器内科",
+    "orthopedic": "整形外科",
+    "ent": "耳鼻咽喉科",
+    "cancer": "がん",
+    "psychiatry": "精神科",
+    "gynae_obs": "産婦人科",
+    "paediatric": "小児科",
+    "kidney": "腎臓",
+    "medicine_kidney": "内科・腎臓",
+    "neuromedicine": "神経内科",
+    "rheumatology": "リウマチ科",
+    "chest_medicine_heart": "呼吸器・内科・心臓",
+    "diabetes_hormone": "糖尿病・ホルモン",
+    "physical_medicine": "リハビリテーション科",
+    "respiratory_medicine": "呼吸器内科",
+    "liver_hepatology": "肝臓・肝臓病",
+    "urology": "泌尿器科",
+    "dental": "歯科",
+    "skin_vd": "皮膚科",
+    "all": "すべて",
+    "about_demo": "ドリームホスピタルについて",
+    "history": "沿革",
+    "md": "院長メッセージ",
+    "mission": "ミッションとビジョン",
+    "cardiology": "循環器科",
+    "neurology": "神経科",
+    "diagnostic": "検査センター",
+    "orthopedics": "整形外科",
+    "pediatrics": "小児科",
+    "gynecology": "婦人科",
+    "obstetrics": "産科"
+  },
+  "footer": {
+    "contactInfo": {
+      "title": "連絡先情報",
+      "hospitalName": "ドリームホスピタル",
+      "address": "Plot No. 380 (旧) 2 (新), Road No. 27 (旧) 16 (新), Dhanmondi, Dhaka-1209, Bangladesh",
+      "phone": "電話: +8801754898514",
+      "email": "メール: info@dreamhospital.com"
+    },
+    "quickLinks": {
+      "title": "クイックリンク",
+      "links": {
+        "aboutUs": "私たちについて",
+        "services": "サービス",
+        "contactUs": "お問い合わせ",
+        "terms": "利用規約",
+        "privacy": "プライバシーポリシー"
+      }
+    },
+    "followUs": {
+      "title": "フォローする"
+    },
+    "location": {
+      "title": "所在地"
+    },
+    "copyright": "© 2025 Dream Hospital. All Rights Reserved."
+  },
+  "banner": {
+    "slide1": {
+      "title": "ドリームホスピタルへようこそ",
+      "subtitle": "地域へ世界水準の医療を提供します。",
+      "buttonText": "詳しく見る"
+    },
+    "slide2": {
+      "title": "専門医が対応",
+      "subtitle": "経験豊富で献身的な医師がサポートします。",
+      "buttonText": "医師を見る"
+    },
+    "slide3": {
+      "title": "最新設備",
+      "subtitle": "最先端の手術室と機器で最良の結果を。",
+      "buttonText": "設備を見る"
+    },
+    "slide4": {
+      "title": "地域の健康キャンプ",
+      "subtitle": "病院の外でもケアを届けます。",
+      "buttonText": "参加する"
+    }
+  },
+  "home-short": {
+    "departments": "診療科",
+    "services": "医療サービス",
+    "find": "医師を探す",
+    "request": "予約を申し込む",
+    "departments-details": "私たちのクリニックの柱",
+    "services-details": "利用可能なすべてのサービス",
+    "find-details": "診療科別のスタッフ一覧",
+    "request-details": "お電話またはフォームでご連絡ください",
+    "more": "さらに見る"
+  },
+  "home": {
+    "welcome": {
+      "title": "ようこそドリームホスピタルへ！",
+      "subtitle": "暮らしのそばで、最新設備の統合型医療システム",
+      "description_1": "私たちは高い専門性を持つ医療チームとして、患者さまに最高品質のケアを提供します。日常の健康診断から高度な手術まで幅広い医療サービスを提供し、地域の健康に貢献します。",
+      "description_2": "ドリームホスピタルは最新の医療技術と設備を備え、患者さまが最良の治療を受けられる環境を整えています。地域の健康と幸福に貢献することを使命としています。",
+      "description_3": "経験豊富な医療スタッフが一人ひとりに寄り添い、温かく安心できる環境づくりに努めています。",
+      "appointment": "予約する",
+      "learn": "詳しく見る",
+      "more_about": "私たちについて詳しく"
+    },
+    "departments": {
+      "title": "診療科のご案内",
+      "subtitle": "提供する医療サービスを知る",
+      "surgery": "外科",
+      "radiology": "放射線科",
+      "pathology": "病理科",
+      "eqp": "最新設備",
+      "eqp_details": "最適な医療体験を届けるため最新の設備を導入しています。",
+      "checkout": "すべての診療科を見る"
+    },
+    "home_doctors": {
+      "title": "医師紹介",
+      "subtitle": "経験豊富で献身的なプロフェッショナルが対応します。",
+      "all": "すべての医師を見る"
+    },
+    "news": {
+      "title": "最新ニュース",
+      "subtitle": "最新情報をチェック",
+      "all": "ニュース一覧へ",
+      "read": "続きを読む"
+    }
+  },
+  "csr": {
+    "title": "私たちのCSR活動",
+    "community-title": "地域支援",
+    "community-description": "無料医療キャンプや健康診断、ウェルネスプログラムを通じて地域に貢献しています。",
+    "community-alt": "地域支援",
+    "education-title": "啓発と教育",
+    "education-description": "学校やNGOと連携し、健康と衛生に関する教育を広めています。",
+    "education-alt": "啓発と教育",
+    "environment-title": "環境への取り組み",
+    "environment-description": "環境負荷を減らすためエコな運用と植林活動を進めています。",
+    "environment-alt": "環境への取り組み",
+    "disaster-title": "災害支援",
+    "disaster-description": "自然災害時には医療支援や食糧提供で被災地をサポートします。",
+    "disaster-alt": "災害支援",
+    "cta-title": "共に社会をより良く",
+    "cta-description": "協力し合う力で健康で幸せな社会をつくりましょう。",
+    "cta-button": "お問い合わせ"
+  },
+  "faq": {
+    "title": "よくある質問",
+    "q1": "面会時間はいつですか？",
+    "a1": "毎日 9:00〜20:00 です。",
+    "q2": "どうやって予約できますか？",
+    "a2": "オンラインまたはお電話で予約できます。",
+    "q3": "救急対応はありますか？",
+    "a3": "はい、24時間365日対応しています。",
+    "q4": "対応している保険会社は？",
+    "a4": "主要な保険会社に対応しています。詳細はお問い合わせください。",
+    "q5": "院内に薬局はありますか？",
+    "a5": "はい、院内に薬局があります。",
+    "q6": "専門医を探すには？",
+    "a6": "サイトの「医師を探す」セクションをご覧ください。",
+    "q7": "支払い方法は？",
+    "a7": "現金、クレジット/デビットカード、オンライン決済に対応しています。",
+    "q8": "救急車サービスはありますか？",
+    "a8": "はい、24時間救急車をご利用いただけます。",
+    "q9": "予約の変更は可能ですか？",
+    "a9": "受付までご連絡いただければ変更可能です。",
+    "q10": "一般診察の料金は？",
+    "a10": "診療科により異なります。詳細はお問い合わせください。",
+    "q11": "院内で検査は受けられますか？",
+    "a11": "はい、院内ラボで各種検査を行っています。",
+    "q12": "駐車場はありますか？",
+    "a12": "はい、無料駐車場をご利用いただけます。",
+    "q13": "診断書の発行はできますか？",
+    "a13": "診察後に発行可能です。窓口でお申し付けください。",
+    "q14": "健康診断パッケージはありますか？",
+    "a14": "目的に合わせた各種パッケージをご用意しています。",
+    "q15": "院内でWi-Fiは使えますか？",
+    "a15": "はい、無料Wi-Fiをご利用いただけます。",
+    "q16": "産科サービスは提供していますか？",
+    "a16": "はい、総合的な産科・小児ケアを提供しています。",
+    "q17": "新型コロナ対策は？",
+    "a17": "定期消毒や検温など厳格な感染対策を行っています。",
+    "q18": "診療記録の請求方法は？",
+    "a18": "診療記録部門までご連絡ください。",
+    "q19": "入院患者の食事は提供されますか？",
+    "a19": "患者さんの食事制限に合わせた食事を提供します。",
+    "q20": "週末も専門医はいますか？",
+    "a20": "はい、事前予約にてご利用いただけます。"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "description": "ご質問やご相談はお気軽に。下記の方法またはフォームからご連絡ください。",
+    "emergency": {
+      "title": "救急",
+      "subtitle": "24時間救急サービス",
+      "phone": "+8801234567890"
+    },
+    "email": {
+      "title": "メール",
+      "subtitle": "お気軽にお送りください",
+      "address": "info@dreamhospital.com"
+    },
+    "location": {
+      "title": "所在地",
+      "address": "Plot No. 380 (旧) 2 (新), Road No. 27 (旧) 16 (新), Dhanmondi, Dhaka-1209, Bangladesh",
+      "map": "Google マップで見る"
+    },
+    "form": {
+      "name": { "label": "お名前", "placeholder": "氏名を入力" },
+      "email": {
+        "label": "メールアドレス",
+        "placeholder": "メールアドレスを入力"
+      },
+      "phone": {
+        "label": "電話番号",
+        "placeholder": "電話番号を入力"
+      },
+      "queryType": {
+        "title": "お問い合わせ種別",
+        "options": {
+          "general": "一般問い合わせ",
+          "appointment": "予約依頼",
+          "feedback": "ご意見・ご感想"
+        }
+      },
+      "selectDoctor": {
+        "label": "医師を選択",
+        "placeholder": "医師を選んでください"
+      },
+      "selectSpeciality": {
+        "label": "診療科を選択",
+        "placeholder": "診療科を選んでください"
+      },
+      "appointmentDate": {
+        "label": "日付を選択",
+        "placeholder": "予約日を選んでください"
+      },
+      "message": {
+        "label": "メッセージ",
+        "placeholder": "内容を入力してください"
+      },
+      "submitButton": "送信"
+    },
+    "imageAlt": "お問い合わせイメージ",
+    "map": {
+      "title": "Google マップで探す",
+      "src": "https://www.google.com/maps?q=23.7468,90.3740&z=17&output=embed"
+    }
+  },
+  "doctors": {
+    "title": "医師紹介",
+    "no_data": "医師が見つかりません",
+    "book": "予約をする"
+  },
+  "about": {
+    "hospital_overview": "病院概要",
+    "hospital_description": "私たちの病院は、先進技術と温かいケアで世界水準の医療を提供することを使命とする総合医療機関です。経験豊富な医師・看護師・スタッフが連携し、各専門分野で質の高い治療を行います。\n\n最先端の診断・治療設備を備え、正確な診断と効果的な治療を実現します。循環器、神経、整形外科、小児科、腫瘍科、救急などの専門部門が協力し、患者一人ひとりに合わせたケアを提供します。\n\n私たちは「患者中心」の医療を徹底し、安全・安心・快適な環境づくりに努めています。最新の手術室や画像・検査機器、24時間体制の集中治療室など、あらゆる医療ニーズに応える体制を整えています。\n\n治療だけでなく予防医療にも注力し、健康診断や啓発プログラムを通じて地域の健康づくりを支援します。革新と倫理を大切にし、コミュニティに信頼される医療機関であり続けます。",
+    "services_glance": "主なサービス",
+    "why_choose_us": "選ばれる理由",
+    "experienced_doctors": "経験豊富な医師陣",
+    "experienced_doctors_desc": "各分野の専門医が在籍し、最新知見に基づいた診断と治療を提供します。",
+    "modern_facilities": "最新設備",
+    "modern_facilities_desc": "先端の診断センター、手術室、快適な病室を備え、効率的で安全な医療を実現します。",
+    "advanced_technology": "高度な技術",
+    "advanced_technology_desc": "ロボット手術やAI診断など革新的技術で精度とスピードを高めます。",
+    "comprehensive_care": "包括的ケア",
+    "comprehensive_care_desc": "予防・診断・治療・リハビリまで多職種連携でトータルサポートします。",
+    "patient_satisfaction": "患者満足度",
+    "patient_satisfaction_desc": "思いやりと効率を両立し、安心していただける医療体験を提供します。",
+    "emergency_services": "24時間救急",
+    "emergency_services_desc": "救急専門チームが常時待機し、迅速かつ適切な初期対応を行います。",
+    "mission_vision": "ミッションとビジョン",
+    "mission": "ミッション",
+    "vision": "ビジョン",
+    "mission_desc": "最新医療と誠実なケアで患者と地域の健康に貢献します。",
+    "mission_state": "先進技術・経験豊富な専門家・継続的改善を通じて質の高い医療を提供します。",
+    "vision_desc": "革新と卓越した患者ケアで世界に認められる医療リーダーを目指します。",
+    "vision_state_1": "個別化医療とテクノロジーでより良いアウトカムを実現。",
+    "vision_state_2": "研究・教育・地域連携で健やかな社会を創造。",
+    "vision_state_3": "安全・品質・革新の標準を打ち立て、誰もがアクセスできる医療を提供。",
+    "core_values": "コアバリュー",
+    "core_value_1": "思いやり",
+    "core_value_2": "品質",
+    "core_value_3": "革新",
+    "core_value_4": "患者中心",
+    "core_value_5": "安全",
+    "core_value_6": "卓越性"
+  },
+  "history": {
+    "title": "沿革",
+    "description": "ドリームホスピタルは1995年に地域医療への貢献を掲げて設立されました。少人数の献身的なチームから始まり、先進医療と温かいケアで信頼を築いてきました。\n\n2005年には最新の医療技術を導入し、循環器、神経、腫瘍など専門治療を拡充。より多くの患者さまに質の高い医療を提供できるようになりました。\n\n2015年には革新的な診断・外科技術が評価され、地域を代表する医療機関として認知されました。\n\n2022年には高度救急、集中治療、リハビリなどの専門ユニットを拡大。今後も革新と献身を原動力に、最高水準の医療を提供し続けます。",
+    "milestone_1": "1995年：地域医療への使命を掲げて設立",
+    "milestone_2": "2005年：最新技術導入で専門治療を拡大",
+    "milestone_3": "2015年：革新と卓越性が評価され地域のリーダーに",
+    "milestone_4": "2022年：救急・集中治療・リハビリ部門を強化"
+  },
+  "departments": {
+    "title": "診療科の概要",
+    "medicine": "内科",
+    "ortho": "整形外科",
+    "phy_medicine": "リハビリテーション科",
+    "urology": "泌尿器科",
+    "cardio": "循環器科",
+    "surgery": "外科",
+    "gynecology": "婦人科・産科",
+    "ent": "耳鼻咽喉科",
+    "gastroenterology": "消化器科",
+    "pediatrics": "小児科",
+    "skin_vd": "皮膚科",
+    "neuro": "神経科",
+    "dermatology": "皮膚科",
+    "dentistry": "歯科",
+    "details": "詳細を見る"
+  },
+  "summary": {
+    "point_1": "パティアで診断サービスをリード",
+    "point_2": "最先端の医療技術と設備",
+    "point_3": "経験豊富で熟練した医療スタッフ",
+    "point_4": "幅広い医療サービスを提供",
+    "point_5": "患者中心のアプローチ",
+    "point_6": "24時間救急サービス",
+    "point_7": "高度な診断・外科手術",
+    "point_8": "母子医療を含む包括的ケア",
+    "point_9": "循環器・神経・腫瘍に特化した専門部署",
+    "point_10": "高度救急体制",
+    "point_11": "多くの搬送手段を備えたロジスティクス",
+    "point_12": "最新の手術室",
+    "point_13": "高度な画像診断・検査施設"
+  },
+  "shortcuts": {
+    "appointment": "予約する",
+    "contact": "お問い合わせ",
+    "find": "Google マップで探す"
+  },
+  "login_signup": {
+    "login": "ログイン",
+    "signup": "新規登録",
+    "phone": "電話番号",
+    "phone_placeholder": "電話番号を入力",
+    "password": "パスワード",
+    "password_placeholder": "パスワードを入力",
+    "remember": "ログイン状態を保持",
+    "forget": "パスワードをお忘れですか？",
+    "access": "アカウントにアクセスできませんか？",
+    "already": "すでにアカウントをお持ちですか？",
+    "no_account": "アカウントをお持ちでない場合",
+    "click_login": "こちらからログイン",
+    "click_signup": "こちらから登録",
+    "invalid_phone": "無効な電話番号です",
+    "no_number": "電話番号が見つかりません",
+    "min_number": "電話番号は10桁以上で入力してください",
+    "max_number": "電話番号は15桁以下で入力してください",
+    "min_pass": "パスワードは6文字以上で入力してください",
+    "wrong_pass": "パスワードが正しくありません",
+    "name": "氏名",
+    "name_placeholder": "氏名を入力",
+    "age": "年齢",
+    "age_placeholder": "年齢を入力",
+    "dob": "生年月日",
+    "gender": "性別",
+    "male": "男性",
+    "female": "女性",
+    "other": "その他",
+    "confirm_password": "パスワード確認",
+    "confirm_password_placeholder": "もう一度入力してください",
+    "email": "メールアドレス",
+    "email_placeholder": "メールアドレスを入力"
+  },
+  "otp": {
+    "otp_verification": "OTP認証",
+    "enter_otp": "送信された4桁のOTPを入力してください",
+    "verify": "認証する",
+    "invalid_otp": "有効な4桁のOTPを入力してください",
+    "resend_in": "再送まで",
+    "resend_otp": "OTPを再送"
+  },
+  "forget_password": {
+    "title": "パスワードをお忘れですか？",
+    "submit": "送信",
+    "email_sent": "登録メールアドレスに送信しました"
+  }
+}
